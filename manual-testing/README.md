@@ -54,7 +54,7 @@ The following features were tested:
 ### Testing Activities
 - Test Case design and execution
 - Functional testing
-- Positive and Negative testing
+- Positive and Negative testing scenarios
 - Input Validation
 - Bug identification and reporting
 
