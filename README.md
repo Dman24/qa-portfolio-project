@@ -19,3 +19,8 @@ The project demonstrates mu understanding of software testing principles, test c
 - Database Validation
 - Manual API Testing (Request & Response Validation, HTTP Methods & Status Codes, and API authetnication)
 
+### About My Learning Journey
+I continuosly develop my QA knowledge and practical skills through hands-on testing projects, documentation, and self-learning.
+
+I am currently focused on strengthening my Software Quality Assurance skills and expanding my knowdledge of different testing approaches and tools.
+
