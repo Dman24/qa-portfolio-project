@@ -22,7 +22,10 @@ I am currently focused on strengthening my Software Quality Assurance skills and
 - Bug Identification and reporting
 - SQL Query Testing
 - Database Validation
-- Manual API Testing (Request & Response Validation, HTTP Methods & Status Codes, and API authetnication)
+- Manual API Testing 
+- Request & Response Validation
+- HTTP Medthods & Status Codes
+- API Authentication
 
 
 
