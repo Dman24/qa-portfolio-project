@@ -8,6 +8,10 @@ This repository showcases my hands-on learning and practice in Software Quality 
 
 The project demonstrates mu understanding of software testing principles, test case design, test execution, bug reporting, database validation, and API testing using different testing tools.
 
+### About My Learning Journey
+I continuosly develop my QA knowledge and practical skills through hands-on testing projects, documentation, and self-learning.
+
+I am currently focused on strengthening my Software Quality Assurance skills and expanding my knowdledge of different testing approaches and tools.
 ### Skills & Testing Knowledge
 - Manual Software Testing
 - Functional Testing (Retesting and Black box testing)
@@ -19,8 +23,5 @@ The project demonstrates mu understanding of software testing principles, test c
 - Database Validation
 - Manual API Testing (Request & Response Validation, HTTP Methods & Status Codes, and API authetnication)
 
-### About My Learning Journey
-I continuosly develop my QA knowledge and practical skills through hands-on testing projects, documentation, and self-learning.
 
-I am currently focused on strengthening my Software Quality Assurance skills and expanding my knowdledge of different testing approaches and tools.
 
