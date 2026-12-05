@@ -551,7 +551,7 @@
           "query": [
             {
               "key": "lastname",
-              "value": ""
+              "value": "Smith"
             }
           ],
           "raw": "{{baseURL}}/booking?lastname"
