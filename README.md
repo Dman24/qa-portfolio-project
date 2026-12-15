@@ -11,7 +11,7 @@ The project demonstrates my understanding of software testing principles, test c
 ### About My Learning Journey
 I continuosly develop my QA knowledge and practical skills through hands-on testing projects, documentation, and self-learning.
 
-I am currently focused on strengthening my Software Quality Assurance skills and expanding my knowdledge of different testing approaches and tools.
+I am currently focused on strengthening my Software Quality Assurance skills and expanding my knowledge of different testing approaches and tools.
 
 ### Skills & Testing Knowledge
 - Manual Software Testing
